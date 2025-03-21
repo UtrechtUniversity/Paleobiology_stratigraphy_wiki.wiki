@@ -1,0 +1,1 @@
+To contribute, you need a GitHub account. A [full introduction](https://www.uu.nl/en/research/research-data-management/tools/software-and-computing/github-and-git) is offered by the RDM service of UU library.
